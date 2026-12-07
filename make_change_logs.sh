@@ -1,5 +1,8 @@
 #!/bin/bash
 # make_change_logs.sh v1.0.0
+#
+# Run: make_change_logs.sh > CHANGELOG.md
+#
 
 split_lines() {
     sed -r 's%([^A-Z ][.]+) ([A-Z])%\1\n\2%g'
