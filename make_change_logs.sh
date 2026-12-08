@@ -12,7 +12,7 @@ dispatch_logs() {
     while read -r LINE ; do
         if echo "$LINE" | grep -Eqsi '^(Add|Create)' ; then
             echo "- $LINE" >> $TMPDIR/Added
-        elif echo "$LINE" | grep -Eqsi '^(Fix|Change|Correct)' ; then
+        elif echo "$LINE" | grep -Eqsi '^(Fix|Change|Correct|Rename)' ; then
             echo "- $LINE" >> $TMPDIR/Fixed
         elif echo "$LINE" | grep -Eqsi '^(Remove|Delete)' ; then
             echo "- $LINE" >> $TMPDIR/Removed
