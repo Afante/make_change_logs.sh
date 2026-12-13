@@ -1,5 +1,5 @@
 #!/bin/bash
-# make_change_logs.sh v1.0.0
+# make_change_logs.sh v1.0.1
 #
 # Run: make_change_logs.sh > CHANGELOG.md
 #
